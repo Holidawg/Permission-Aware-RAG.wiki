@@ -16,3 +16,16 @@ The sha256 hash becomes important in custom_rag.py:
     `raise ValueError(...)`
 
 This is important to ensure that the documents being indexed are exactly the documents that the manifest has approved.
+
+This is how sha256 hashes are created: 
+
+`import hashlib`
+
+`from pathlib import Path`
+
+
+`data = Path("employee_handbook.md").read_bytes()`
+
+`hash_value = hashlib.sha256(data).hexdigest()`
+
+`print(hash_value)`
