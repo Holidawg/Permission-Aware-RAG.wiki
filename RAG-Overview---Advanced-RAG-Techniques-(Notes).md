@@ -25,11 +25,9 @@ Semantic Routing: embed question and choose prompt based on similarity
 Documents are embedded into the embedding space (3D vector space)
 Question is embedded into the 3D vector space too, and to find what documents to retrieve we literally see which document is the most nearby in that space.
 
-Uses K-nearest neighbors 
+* Uses K-nearest neighbors 
 
-Screenshot 2026-12-10 at 10.27.38 PM.png
-
-Vectorstores are the implementor of the 3D vector space  
+* Vectorstores are the implementor of the 3D vector space  
 
 **Generation**
 
